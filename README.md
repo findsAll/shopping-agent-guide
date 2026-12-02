@@ -9,6 +9,15 @@
 - **Buy link converter** - paste a Weidian, Taobao or 1688 product link and get buy links for all major shopping agents (Hipobuy, Acbuy, CSSBuy, Kakobuy, Oopbuy, CNfans, Sugargoo, Superbuy, USFans and more) → https://qc.jgfc.fun/buy-convert
 - **How-to guides** → https://qc.jgfc.fun/guides
 
+## Guides
+
+- How to buy from 1688 (MOQ, tiered pricing, agent flow) → https://qc.jgfc.fun/guides/how-to-buy-from-1688/
+- Shopping agent fees explained (service fee, FX markup, freight) → https://qc.jgfc.fun/guides/shopping-agent-fees-explained/
+- Volumetric weight explained (why bulky light parcels cost more) → https://qc.jgfc.fun/guides/volumetric-weight-explained/
+- Weidian QC photos explained → https://qc.jgfc.fun/guides/weidian-qc-photos/
+- How to buy from Weidian → https://qc.jgfc.fun/guides/how-to-buy-from-weidian/
+- Shipping calculator → https://qc.jgfc.fun/guides/shipping-calculator
+
 ## Why compare before you buy
 
 The same 1 kg clothing parcel can cost very different amounts depending on the agent and shipping line. Comparing rates on the same parcel can save 30%+. Always check QC photos and measured weight first - international shipping is charged by volumetric weight.
